@@ -11,8 +11,8 @@
 <meta property="og:site_name" content="Subbies App">
 <meta property="og:title" content="SUBBIES APP – Your Paperwork, MTD and Tax Made Simple">
 <meta property="og:description" content="As a self-employed subcontractor, you may now fall within HMRC’s MTD requirements. Accounting support through Subbies App.">
-<meta property="og:url" content="https://bwa2026.github.io/bailey-mk-subbies/">
-<meta property="og:image" content="https://bwa2026.github.io/bailey-mk-subbies/preview.jpg">
+<meta property="og:url" content="https://bwa2026.github.io/SA001/">
+<meta property="og:image" content="https://bwa2026.github.io/SA001/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="800">
@@ -176,7 +176,14 @@ fieldset.field{border:0;margin:18px 0 0;padding:0;min-width:0}
   .tick{display:none}
   .step span{font-size:11px}
 }
-.mtd-notice{margin:22px 18px 0;padding:20px 18px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--y);border-radius:16px}.mtd-notice p{font-size:16px;line-height:1.55;color:#E8E8E8}.mtd-notice p+p{margin-top:12px}.mtd-notice strong{color:#fff;font-weight:700}.mtd-notice .audience{font-size:12px;letter-spacing:.7px;color:var(--muted);margin-bottom:12px}.mtd-notice .accounting{padding-top:12px;border-top:1px solid var(--line)}.mtd-notice .saving-line{color:var(--y);font-weight:800}.mtd-notice + .mtd{padding-top:16px}@media(max-width:350px){.mtd-notice{margin-left:14px;margin-right:14px}}
+.mtd-notice{margin:22px 18px 0;padding:20px 18px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--y);border-radius:16px}
+.mtd-notice .notice-title{font-family:var(--body);font-size:18px;font-weight:800;line-height:1.3;color:var(--ink)}
+.mtd-notice p{font-size:16px;line-height:1.45;color:#E8E8E8;margin-top:9px}
+.mtd-notice .notice-accounting{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+.mtd-notice .notice-accounting h3{font-size:16px;font-weight:800;line-height:1.3;color:var(--ink)}
+.mtd-notice .saving-line{color:var(--y);font-weight:800;margin-top:14px}
+.mtd-notice + .mtd{padding-top:16px}
+@media(max-width:350px){.mtd-notice{margin-left:14px;margin-right:14px}}
 </style>
 </head>
 <body>
@@ -215,11 +222,14 @@ fieldset.field{border:0;margin:18px 0 0;padding:0;min-width:0}
 
   <!-- MTD -->
   <section class="mtd-notice" aria-label="MTD information for subcontractors">
-<p class="audience">For Bailey MK subcontractors</p>
-<p>As a self-employed subcontractor, you may now fall within HMRC's MTD requirements.</p>
-<p>If you haven't already checked your MTD status, now is the time to ensure you're prepared.</p>
-<p class="accounting">Your paperwork, MTD submissions and annual tax return are managed by accounting professionals, all through one service.</p>
-<p class="saving-line">No need to pay for a separate accountant.</p>
+  <h2 class="notice-title">HMRC’s MTD requirements may now apply to you.</h2>
+  <p>If you haven’t already checked your MTD status, now is the time to make sure you’re prepared.</p>
+  <p class="saving-line">Free MTD Check – find out if MTD applies to you.</p>
+  <div class="notice-accounting">
+    <h3>Managed by accounting professionals</h3>
+    <p>Your paperwork, MTD submissions and annual tax return are all handled through one service.</p>
+  </div>
+  <p class="saving-line">No need to pay for a separate accountant.</p>
 </section>
   <section class="mtd reveal">
     <div class="mtd-card">
@@ -233,11 +243,12 @@ fieldset.field{border:0;margin:18px 0 0;padding:0;min-width:0}
   <section class="services" aria-label="Our services">
     <h2 class="sec-title reveal">What the app <span>handles for you</span></h2>
     <ul class="list">
+      <li class="row reveal"><div class="txt"><h3>Free MTD Check</h3><p>Find out whether you are required to register for MTD and submit quarterly updates.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>MTD Registration</h3><p>Get registered and ready for the new HMRC requirements.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>Timesheets &amp; Invoices</h3><p>Create and manage your timesheets and invoices with ease.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>CIS Statements</h3><p>Your CIS deductions recorded and reconciled.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>CIS Refund Claims</h3><p>Helping you reclaim any tax you’re entitled to.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
-      <li class="row reveal"><div class="txt"><h3>Receipts &amp; Expense Tracking</h3><p>Snap your receipts and keep your expenses organised.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
+      <li class="row reveal"><div class="txt"><h3>Receipts &amp; Expense Tracking</h3><p>Your receipts and expense records stored digitally, all in one place.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>Retention Tracking</h3><p>Keep track of your money and when it’s due.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>New Contractor Setup</h3><p>Your paperwork prepared when joining a new contractor.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
       <li class="row reveal"><div class="txt"><h3>MTD Quarterly Submissions</h3><p>Your quarterly updates professionally prepared and submitted to HMRC.</p></div><span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span></li>
@@ -262,7 +273,7 @@ fieldset.field{border:0;margin:18px 0 0;padding:0;min-width:0}
     </div>
   </section>
 
-  <footer>Independent accounting service. Not an official Bailey MK or HMRC communication. Professional services subject to engagement terms.</footer>
+  <footer>Independent accounting service. Not an official HMRC communication. Professional services subject to engagement terms.</footer>
 </main>
 
 <div class="cta-bar">
@@ -357,11 +368,11 @@ fieldset.field{border:0;margin:18px 0 0;padding:0;min-width:0}
     var type=typeEl.value;
     if(SHEET_ENDPOINT){
       try{
-        var fd=new FormData();fd.append('name',name);fd.append('phone',phone);fd.append('type',type);fd.append('source','Bailey MK subcontractor page');
+        var fd=new FormData();fd.append('name',name);fd.append('phone',phone);fd.append('type',type);fd.append('source','SA001');
         if(navigator.sendBeacon){navigator.sendBeacon(SHEET_ENDPOINT,fd);}else{fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',body:fd});}
       }catch(err){}
     }
-    var msg="New Query – Subbies App (Bailey MK subcontractor)\n\nName: "+name+"\nNumber: "+phone+"\nBusiness: "+type;
+    var msg="New Enquiry – Subbies App\n\nName: "+name+"\nMobile: "+phone+"\nBusiness Type: "+type+"\n\nCampaign Reference: SA001";
     window.location.href='https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg);
   });
 })();
